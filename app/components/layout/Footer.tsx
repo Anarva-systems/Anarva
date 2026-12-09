@@ -55,7 +55,7 @@ export default function Footer() {
                         <p className="text-zinc-500 text-xs font-mono uppercase tracking-widest leading-relaxed max-w-xs">
                             ANARVA SYSTEMS<br />
                             PRECISION DIGITAL ENGINEERING<br />
-                            EST. 2024 &bull; GLOBAL OPERATIONS
+                            EST. 2025 &bull; GLOBAL OPERATIONS
                         </p>
                     </div>
 
@@ -81,7 +81,7 @@ export default function Footer() {
 
                 {/* 3. Bottom Bar */}
                 <div className="border-t border-white/5 py-8 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] font-mono uppercase tracking-widest text-zinc-600">
-                    <span>&copy; {new Date().getFullYear()} ANARVA SYSTEMS INC.</span>
+                    <span>&copy; 2025 ANARVA SYSTEMS INC.</span>
                     <div className="flex gap-8">
                         <Link href="/privacy" className="hover:text-zinc-400 transition-colors">Privacy Protocol</Link>
                         <Link href="/terms" className="hover:text-zinc-400 transition-colors">Terms of Service</Link>
